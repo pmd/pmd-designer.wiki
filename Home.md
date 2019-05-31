@@ -26,6 +26,8 @@ There are several ways to focus a node for inspection:
 * **From the source code:** maintain **CTRL** for a second until the code area becomes mostly blue. Then, each node you hover over on the code area will be selected automatically. Example:
 
 ![Ctrl-hover selection example][images/node-selection.gif]
+![Ctrl-hover selection example](images/node-selection.gif)
+[[images/node-selection.gif]]
 
 
 
