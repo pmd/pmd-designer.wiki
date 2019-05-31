@@ -39,9 +39,37 @@ The left panel displays the following information:
 
 * **XPath attributes:** this basically are all the attributes available in XPath queries. Those attributes are wrappers around a Java getter, so you can obtain documentation on the relevant Javadoc (that's not yet integrated into the designer)
 * **Metrics:** for nodes that support it, the values of metrics are displayed in this panel
-* **Scopes:** This is java specific and displays some representation of the symbol table. You mostly don't need it. If you select eg a variable id, its usages are highlighted automatically:
+* **Scopes:** This is java specific and displays some representation of the symbol table. You mostly don't need it. If you select eg a variable id, its usages are already highlighted automatically without opening the panel:
 
 ![Usages highlight example](images/usages.gif)
+
+
+## XPath rule design
+
+
+The bottom part of the UI is dedicated to designing XPath rules:
+
+![Bottom UI](images/bottom-ui.png)
+
+
+The center is an XPath expression. As you type it, the matched nodes are updated on the right, and highlighted on the code area. Autocompletion is available on some languages.
+
+The left panel may be used to [define new properties](https://pmd.github.io/latest/pmd_userdocs_extending_defining_properties.html#for-xpath-rules) for your prototype rule. (Note: this UI is about to be changed)
+
+### Exporting to an XML rule
+
+The little **export icon** next to the gear icon opens a menu to export your rule. This menu lets you fill-in the metadata necessary for an XPath rule to be included in a ruleset.
+
+![Export example](images/export-example.gif)
+
+
+
+
+
+
+
+
+
 
 
 
