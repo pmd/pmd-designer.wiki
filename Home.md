@@ -63,6 +63,12 @@ The little **export icon** next to the gear icon opens a menu to export your rul
 ![Export example](images/export-example.gif)
 
 
+## Other stuff
+
+* **Available languages:** the `pmd-ui` jar doesn't include any PMD language module, but picks up on the language modules that are on its the classpath of its VM.
+  * You also need a compatible `pmd-core`. For now, newer designer (eg 6.15.0) support `pmd-core` + languages as old as version 6.11.0. This will be clarified in the app someday. 
+* **Main class:** The main class of the app is `net.sourceforge.pmd.util.fxdesigner.DesignerStarter`, and *not* the `Designer` class in the same package.
+* **Settings management:** application state is for now saved in a file somewhere in a sub directory of your user home directory. You can verify exactly where by opening the menu **About > About**. The format of this file is not public API and is subject to change between minor versions of the designer, until we may figure out a more flexible persistence scheme.
 
 
 
