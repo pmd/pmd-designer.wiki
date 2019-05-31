@@ -22,7 +22,12 @@ You can enter source code in the middle zone.
 ### Selecting nodes
 
 There are several ways to focus a node for inspection:
-* **From the tree view or the crumb bar:** just click on an item
+* **From the tree view:** just click on an item
+* **From the crumb bar:** the crumb bar below the code area shows the ancestors of the currently selected node, and is empty if you have no selection:
+
+![Ancestor crumb bar example](images/parents-bar.gif)
+
+
 * **From the source code:** maintain **CTRL** for a second until the code area becomes mostly blue. Then, each node you hover over on the code area will be selected automatically. Example:
 
 ![Ctrl-hover selection example](images/hover-selection.gif)
