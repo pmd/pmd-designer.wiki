@@ -23,6 +23,7 @@ You can enter source code in the middle zone.
 
 There are several ways to focus a node for inspection:
 * **From the tree view:** just click on an item
+   * Since 6.16.0, the tree view is also searchable: press CTRL+F when it's focused, or click on the `Search` :mag_right: button and enter a search query. You can cycle through results with `CTRL+TAB` or `CTRL+F3`, and cycle back with `CTRL+SHIFT+TAB` or `CTRL+SHIFT+F3`
 * **From the crumb bar:** the crumb bar below the code area shows the ancestors of the currently selected node, and is empty if you have no selection:
 
 ![Ancestor crumb bar example](images/parents-bar.gif)
