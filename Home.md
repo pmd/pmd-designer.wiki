@@ -15,7 +15,9 @@ The rule designer is both a way to inspect the tree on which PMD rules run on, a
 
 
 You can enter source code in the middle zone. 
-* Make sure to select the correct language and version for your source code with the cog icon **`⚙`** on the top! 
+* Make sure to select the correct language and version for your source code:
+   * Language is set app-wide with the blue button in the menu-bar
+   * If the language has several language versions, you can select a specific one with the choicebox just above the code area
 * If the source is valid using this setting, the tree to the right will update to display the AST of the code
 * When selecting a node, the left panel updates with information about a node
 
