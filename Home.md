@@ -57,6 +57,7 @@ The bottom part of the UI is dedicated to designing XPath rules:
 
 The center is an XPath expression. As you type it, the matched nodes are updated on the right, and highlighted on the code area. Autocompletion is available on some languages.
 
+Note: you can keep several rules in the editor (there's a tab for each of them).
 
 ### Rule properties
 
@@ -87,6 +88,85 @@ The edition menu of a property looks like the following:
 The little **export icon** next to the gear icon opens a menu to export your rule. This menu lets you fill-in the metadata necessary for an XPath rule to be included in a ruleset.
 
 ![Export example](images/export-example.gif)
+
+
+### Testing a rule
+
+PMD has its own XML format to describe rule tests and execute them using our test framework. The designer includes a test editor, which allows you to edit such files or create a new one directly as you edit the rule. This is what the panel left of the XPath expression area is for.
+
+#### Testing model
+
+A rule test describes 
+* the configuration of the rule
+* the source on which to run
+* the expected violations
+* a description (to name the test)
+
+When executing a test, the rule is run on the source with the given configuration, then the violations it finds are compared to the expected ones.
+
+#### Adding tests
+
+Tests can be added in one of four ways:
+* **From an XML file:** if you already have a test XML file for your tests, you can load all the tests it defines easily:
+
+![Test import example](images/test-import.gif)
+
+* **From the current source:** A new test case with a default configuration is created, with the source that is currently in the editor
+
+* **With an empty source:** A new test case with a default configuration is created, with an empty source file. You must edit the source yourself then.
+
+* **From an existing test case:** Each test case list item has a "Copy" button which duplicates the test and loads the new one.
+
+#### Test status
+
+In the designer, the test panel is a list of test cases. Their status (passing, failing, error, unknown) is color coded. 
+
+<details>
+   <summary>Test status color coding examples</summary>
+
+All tests passing (green):
+
+![All green](images/tests-all-green.png)
+
+A failing test (orange):
+
+![Failing](images/test-failing.png)
+
+</details>
+
+#### Loading a test case
+
+Each test has a piece of source, which you can edit independently of the others, when the test is **loaded in the editor**. Additional rule configuration options can be chosen when the test is loaded.
+
+Loading is done with the **Load** button:
+
+![Test import example](images/test-load.gif)
+
+Only one test case may be loaded at a time. If the loaded test is unloaded, the editor reverts back to the state it had before the first test case was loaded.
+
+#### Editing a loaded test case
+
+When a test is loaded, *the source you edit in the code area is the source of the test*. Changes are independent from other tests, and from the piece of source that was previously in the editor.
+
+When a test is loaded, an additional toolbar shows up at the top of the code area:
+
+![Failing](images/test-toolbar.png)
+
+##### Expected violations
+
+The **"Expected violations"** button is used to add or edit the expected violations.
+
+Initially the list of violations is empty. You can add violations by **dragging and dropping nodes** onto the button or its popup, from any control that displays nodes. For example:
+
+
+![Failing](images/test-add-violation.gif)
+
+
+##### Test case rule configuration
+
+Rule properties can be configured for each test case independently using the **"Property mapping"** button. For example:
+
+![Failing](images/test-property.gif)
 
 
 ## Other stuff
