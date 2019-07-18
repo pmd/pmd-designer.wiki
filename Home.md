@@ -55,7 +55,30 @@ The bottom part of the UI is dedicated to designing XPath rules:
 
 The center is an XPath expression. As you type it, the matched nodes are updated on the right, and highlighted on the code area. Autocompletion is available on some languages.
 
-The left panel may be used to [define new properties](https://pmd.github.io/latest/pmd_userdocs_extending_defining_properties.html#for-xpath-rules) for your prototype rule. (Note: this UI is about to be changed)
+
+### Rule properties
+
+Above the XPath expression area, the **"Properties"** button allows you to [define new properties](https://pmd.github.io/latest/pmd_userdocs_extending_defining_properties.html#for-xpath-rules) for your prototype rule. You can also edit the existing properties.
+
+When you click on it, a small popup appears:
+
+![Property definition popup](images/property-defs.png)
+
+The popup contains in the center a list of currently defined properties, displaying their name and expected type.
+
+* **Adding**: the "Add property" button adds a row to the table
+* **Deleting**: each item has a "Trash" button to delete the property
+* **Editing**: each property can be further edited by clicking on the "Ellipsis" button on the right
+
+#### Editing properties
+
+The edition menu of a property looks like the following:
+
+![Property edition popup](images/property-edit.png)
+
+* You can edit the name, description, expected type, and default value of the property
+* All this information is exported with the rule definition (see [Exporting to an XML rule](#exporting-to-an-xml-rule))
+* The default value is used unless you're editing a test case, and you set a custom value for the test case. TODO link
 
 ### Exporting to an XML rule
 
