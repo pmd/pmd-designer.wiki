@@ -109,7 +109,7 @@ When executing a test, the rule is run on the source with the given configuratio
 Tests can be added in one of four ways:
 * **From an XML file:** if you already have a test XML file for your tests, you can load all the tests it defines easily:
 
-![Test import example](images/test-import.gif)
+![Test import example](images/tests/import.gif)
 
 * **From the current source:** A new test case with a default configuration is created, with the source that is currently in the editor
 
@@ -126,11 +126,11 @@ In the designer, the test panel is a list of test cases. Their status (passing, 
 
 All tests passing (green):
 
-![All green](images/tests-all-green.png)
+![All green](images/tests/all-green.png)
 
 A failing test (orange):
 
-![Failing](images/test-failing.png)
+![Failing](images/tests/failing.png)
 
 </details>
 
@@ -140,7 +140,7 @@ Each test has a piece of source, which you can edit independently of the others,
 
 Loading is done with the **Load** button:
 
-![Test import example](images/test-load.gif)
+![Test import example](images/tests/load.gif)
 
 Only one test case may be loaded at a time. If the loaded test is unloaded, the editor reverts back to the state it had before the first test case was loaded.
 
@@ -150,7 +150,7 @@ When a test is loaded, *the source you edit in the code area is the source of th
 
 When a test is loaded, an additional toolbar shows up at the top of the code area:
 
-![Failing](images/test-toolbar.png)
+![Failing](images/test/toolbar.png)
 
 ##### Expected violations
 
@@ -159,14 +159,14 @@ The **"Expected violations"** button is used to add or edit the expected violati
 Initially the list of violations is empty. You can add violations by **dragging and dropping nodes** onto the button or its popup, from any control that displays nodes. For example:
 
 
-![Failing](images/test-add-violation.gif)
+![Failing](images/tests/add-violation.gif)
 
 
 ##### Test case rule configuration
 
 Rule properties can be configured for each test case independently using the **"Property mapping"** button. For example:
 
-![Failing](images/test-property.gif)
+![Failing](images/tests/property.gif)
 
 
 ## Other stuff
