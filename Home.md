@@ -59,6 +59,10 @@ The center is an XPath expression. As you type it, the matched nodes are updated
 
 Note: you can keep several rules in the editor (there's a tab for each of them).
 
+### Testing rules
+
+The left panel contains test cases for your rule. [Usage of this feature is described on this other page](Testing.md) 
+
 ### Rule properties
 
 Above the XPath expression area, the **"Properties"** button allows you to [define new properties](https://pmd.github.io/latest/pmd_userdocs_extending_defining_properties.html#for-xpath-rules) for your prototype rule. You can also edit the existing properties.
